@@ -1,0 +1,2 @@
+# Web — SECURITY example (illustrative, NOT RUN)
+Hypothetical code concatenates user input into a SQL query. Static evidence suggests unsafe query construction; exploitability remains SUSPECTED until verified in an authorized isolated environment. Propose parameterized queries using the actual database driver. Verify ordinary input, special characters treated as data, and access-control regression with synthetic records. Do not test production or disclose secrets. All runtime checks NOT RUN; approval required before edits.

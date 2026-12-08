@@ -1,0 +1,2 @@
+# Java — DEBUG example (illustrative, NOT RUN)
+For `int[] a = {80,90,75};`, loop condition `i <= a.length` accesses index 3. Static diagnosis: off-by-one, expected ArrayIndexOutOfBoundsException. Proposed minimal change: `i < a.length`. Tests: normal array prints three values; empty array prints nothing; singleton prints one value. Compile with javac and run configured tests in authorized environment. All tests NOT RUN.

@@ -1,0 +1,2 @@
+# Python — DEBUG example (illustrative, NOT RUN)
+`def mean(xs): return sum(xs)/len(xs)` fails for an empty list. Expected behavior must be agreed: assume empty input should raise ValueError with a clear message. Static diagnosis: division by zero. Proposed patch after approval: check `if not xs: raise ValueError("empty input")` before division. Tests: [2,4] → 3.0; [] → ValueError; [0] → 0.0. Run configured pytest suite after approval. All tests NOT RUN; no runtime evidence claimed.
